@@ -6,9 +6,9 @@ function http_request_get($url)
     curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
     curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
 
-    // ✅ Tambahkan identitas aplikasi kamu di sini
+    // 🟢 Tambahkan User-Agent agar tidak ditolak oleh NewsAPI
     curl_setopt($ch, CURLOPT_HTTPHEADER, [
-        'User-Agent: RicoAditioNewsClient/1.0 (+http://localhost/rest-client3)'
+        'User-Agent: RicoAditioNewsClient/1.0 (+http://localhost/project_news)'
     ]);
 
     $output = curl_exec($ch);
